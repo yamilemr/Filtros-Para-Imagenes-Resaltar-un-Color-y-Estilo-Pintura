@@ -1,0 +1,20 @@
+# Entornos virtuales y configuración del editor
+.venv/
+.python-version
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info
+build/
+dist/
+wheels/
+
+# Archivos generados por Jupyter Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Archivos temporales
+tmp/
+temp/
